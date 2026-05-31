@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quiosque do Batata</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header>
+
+<div class="banner">
+<img src="imagens/banner.jpg" alt="">
+</div>
+
+<div class="loja">
+
+<div class="logo">
+<img src="imagens/logo.png" alt="Logo">
+</div>
+
+<div class="info">
+<h1>Quiosque do Batata</h1>
+<p>Torres • Beira Mar</p>
+</div>
+
+
+
+</div>
+
+</header>
+
+<section class="pesquisa">
+
+<input
+type="text"
+id="busca"
+placeholder="Buscar no cardápio..."
+>
+
+</section>
+
+<nav class="categorias">
+
+<button onclick="filtrar('todos', this)" class="ativo">Todos</button>
+
+<button onclick="filtrar('acai', this)">Açaí</button>
+
+<button onclick="filtrar('bebidas', this)">Bebidas</button>
+
+<button onclick="filtrar('drinks', this)">Drinks</button>
+
+<button onclick="filtrar('frutas', this)">Frutas</button>
+
+</nav>
+
+<main id="cardapio">
+
+<!-- AÇAÍ -->
+
+<div class="item acai">
+
+<img src="imagens/acai.jpg">
+
+<div class="texto">
+
+<h3>Açaí Pequeno</h3>
+
+<p>
+Banana, morango, leite condensado,
+leite ninho, granola e paçoca.
+<br>
+(nutella + R$ 7,00)
+</p>
+
+<span>R$ 25,00</span>
+
+</div>
+
+</div>
+
+<div class="item acai">
+
+<img src="imagens/acai.jpg">
+
+<div class="texto">
+
+<h3>Açaí Médio</h3>
+
+<p>
+400ml com acompanhamentos.
+</p>
+
+<span>R$ 30,00</span>
+
+</div>
+
+</div>
+
+<div class="item acai">
+
+<img src="imagens/acai.jpg">
+
+<div class="texto">
+
+<h3>Açaí Grande</h3>
+
+<p>
+500ml com acompanhamentos.
+</p>
+
+<span>R$ 35,00</span>
+
+</div>
+
+</div>
+
+<!-- SUCOS -->
+
+<div class="item bebidas">
+
+<img src="imagens/suco.jpg">
+
+<div class="texto">
+
+<h3>Suco Natural 500ml</h3>
+
+<p>Frutas da estação.</p>
+
+<span>R$ 13,00</span>
+
+</div>
+
+</div>
+
+<div class="item bebidas">
+
+<img src="imagens/suco.jpg">
+
+<div class="texto">
+
+<h3>Suco Natural 770ml</h3>
+
+<p>Frutas da estação.</p>
+
+<span>R$ 18,00</span>
+
+</div>
+
+</div>
+
+<!-- CAIPIRINHA -->
+
+<div class="item drinks">
+
+<img src="imagens/caipirinha.png">
+
+<div class="texto">
+
+<h3>Caipirinha 500ml</h3>
+
+<p>Escolha seu sabor.</p>
+
+<div class="sabores">
+
+<div class="sabor">
+<img src="imagens/abacaxi.jpg">
+<span>Abacaxi</span>
+</div>
+
+<div class="sabor">
+<img src="imagens/morango.jpg">
+<span>Morango</span>
+</div>
+
+<div class="sabor">
+<img src="imagens/limao.jpg">
+<span>Limão</span>
+</div>
+
+<div class="sabor">
+<img src="imagens/maracuja.jpg">
+<span>Maracujá</span>
+</div>
+
+<div class="sabor">
+<img src="imagens/kiwi.jpg">
+<span>Kiwi (+R$ 5,00)</span>
+</div>
+
+</div>
+
+<span>R$ 30,00</span>
+
+</div>
+
+</div>
+
+<!-- CAIPIRÃO -->
+
+<div class="item drinks">
+
+<img src="imagens/caipira.jpg">
+
+<div class="texto">
+
+<h3>Caipirão 770ml</h3>
+
+<p>Escolha seu sabor.</p>
+
+<div class="sabores">
+
+<div class="sabor">
+<img src="imagens/abacaxi.jpg">
+<span>Abacaxi</span>
+</div>
+
+<div class="sabor">
+<img src="imagens/morango.jpg">
+<span>Morango</span>
+</div>
+
+<div class="sabor">
+<img src="imagens/limao.jpg">
+<span>Limão</span>
+</div>
+
+<div class="sabor">
+<img src="imagens/maracuja.jpg">
+<span>Maracujá</span>
+</div>
+
+<div class="sabor">
+<img src="imagens/kiwi.jpg">
+<span>Kiwi (+R$ 5,00)</span>
+</div>
+
+</div>
+
+<span>R$ 35,00</span>
+
+</div>
+
+</div>
+
+<!-- CAPETA -->
+
+<div class="item drinks">
+
+<img src="imagens/capeta.jpg">
+
+<div class="texto">
+
+<h3>Capeta 500ml</h3>
+
+<p>Escolha seu sabor.</p>
+
+<div class="sabores">
+
+<div class="sabor">
+<img src="imagens/abacaxi.jpg">
+<span>Abacaxi</span>
+</div>
+
+<div class="sabor">
+<img src="imagens/morango.jpg">
+<span>Morango</span>
+</div>
+
+<div class="sabor">
+<img src="imagens/maracuja.jpg">
+<span>Maracujá</span>
+</div>
+
+<div class="sabor">
+<img src="imagens/pina-colada.jpg">
+<span>Piña Colada (+R$ 5,00)</span>
+</div>
+
+<div class="sabor">
+<img src="imagens/chocolate.jpg">
+<span>Chocolate</span>
+</div>
+
+<div class="sabor">
+<img src="imagens/chocolate-morango.jpg">
+<span>Chocolate com Morango</span>
+</div>
+
+</div>
+
+<span>R$ 30,00</span>
+
+</div>
+
+</div>
+
+<!-- CAPETÃO -->
+
+<div class="item drinks">
+
+<img src="imagens/capeta.jpg">
+
+<div class="texto">
+
+<h3>Capetão 770ml</h3>
+
+<p>Escolha seu sabor.</p>
+
+<div class="sabores">
+
+<div class="sabor">
+<img src="imagens/abacaxi.jpg">
+<span>Abacaxi</span>
+</div>
+
+<div class="sabor">
+<img src="imagens/morango.jpg">
+<span>Morango</span>
+</div>
+
+<div class="sabor">
+<img src="imagens/maracuja.jpg">
+<span>Maracujá</span>
+</div>
+
+<div class="sabor">
+<img src="imagens/pina-colada.jpg">
+<span>Piña Colada (+R$ 5,00)</span>
+</div>
+
+<div class="sabor">
+<img src="imagens/chocolate.jpg">
+<span>Chocolate</span>
+</div>
+
+<div class="sabor">
+<img src="imagens/chocolate-morango.jpg">
+<span>Chocolate com Morango</span>
+</div>
+
+</div>
+
+<span>R$ 35,00</span>
+
+</div>
+
+</div>
+
+
+</main>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
